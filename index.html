@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Desbloqueio Secreto</title>
+<style>
+    body {
+        background: #0d0d0d;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding-top: 80px;
+    }
+    input {
+        padding: 12px;
+        font-size: 20px;
+        width: 180px;
+        text-align: center;
+        border-radius: 8px;
+        border: none;
+        outline: none;
+    }
+    button {
+        padding: 12px 20px;
+        font-size: 18px;
+        margin-left: 10px;
+        border: none;
+        background: #28a745;
+        color: white;
+        cursor: pointer;
+        border-radius: 8px;
+    }
+    button:hover {
+        background: #34c759;
+    }
+    #mensagem {
+        margin-top: 30px;
+        font-size: 24px;
+    }
+</style>
+</head>
+<body>
+
+<h1>🔐 Área de Desbloqueio</h1>
+<p>Digite o código secreto para continuar:</p>
+
+<input id="campo" type="text" placeholder="Código">
+<button onclick="verificar()">OK</button>
+
+<p id="mensagem"></p>
+
+<script>
+function verificar() {
+    const valor = document.getElementById("campo").value;
+
+    if (valor === "1920") {
+        document.getElementById("mensagem").innerHTML = 
+        "🎉 <b>Parabéns!</b> Você concluiu o desafio!<br>Missão final desbloqueada!";
+    } else {
+        document.getElementById("mensagem").innerHTML = 
+        "❌ Código incorreto. Tente novamente!";
+    }
+}
+</script>
+
+</body>
+</html>
